@@ -90,3 +90,45 @@ button{
     color: hsl(313, 100%, 50%);
 }
 
+.gallery{
+    text-align:center;
+    padding:40px;
+}
+
+.gallery img{
+    width:250px;
+    margin:10px;
+}
+
+/* Contact Form */
+.contact{
+    padding:40px;
+    text-align:center;
+}
+
+.contact form{
+    width:300px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.contact button{
+    background:purple;
+    color:white;
+    border:none;
+    padding:10px;
+}
+
+/* Footer */
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
