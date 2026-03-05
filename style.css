@@ -1,0 +1,92 @@
+h1{
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-style: Arial, sans-serif;
+}
+p{
+   font-style: italic;
+   font-size: 24PX;
+   
+}
+nav{
+    background-color: black;
+    padding: 10px;
+
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    margin: 0 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+button{
+    background-color: purple;
+    color: white;
+    /* border: none; */
+    padding: 12px ;
+    cursor: pointer;
+    
+}
+.courses{
+    padding: 40px;
+    text-align: center;
+    
+}
+
+
+.courses h2{
+    text-align:center;
+    font-size:32px;
+    animation: slide 2s infinite alternate, colorChange 4s infinite;
+}
+
+/* movement */
+@keyframes slide{
+    from{ transform: translateX(-20px); }
+    to{ transform: translateX(20px); }
+}
+
+/* color changing */
+@keyframes colorChange{
+    0%{ color: purple; }
+    50%{ color: blue; }
+    100%{ color: green; }
+    100%{ color: palevioletred; }
+    100%{ color: hsl(313, 100%, 50%); }
+}
+
+/* decoration line */
+.courses h2::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:4px;
+    background:purple;
+    margin:10px auto;
+}
+.course-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.course{
+    background-color: white;
+    padding: 20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1); 
+    width: 200px;
+    color: hsl(313, 100%, 50%);
+}
+
